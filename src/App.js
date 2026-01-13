@@ -111,7 +111,7 @@ class App extends Component {
       }
 
       const selection_label = this.state.selection.id
-      const url = new URL('https://ardwrgr7s5.execute-api.us-east-2.amazonaws.com/v1/getarticles')
+      const url = new URL('http://localhost:5000/getarticles')
       const params = { level3: selection_label }
 
       getAllData(params).then((data) => {
@@ -204,7 +204,7 @@ class App extends Component {
 
   componentDidMount() {
     // connect to petal-api to fetch articles list.
-    fetch('https://ardwrgr7s5.execute-api.us-east-2.amazonaws.com/v1/getalllabels')
+    fetch('http://localhost:5000/getalllabels')
     .then(res => res.json())
     .then((data) => {
 
